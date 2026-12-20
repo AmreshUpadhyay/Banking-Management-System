@@ -1,0 +1,13 @@
+
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run Banking Management System",
+      "request": "launch",
+      "mainClass": "com.banking.Main",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
